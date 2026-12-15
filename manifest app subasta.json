@@ -1,0 +1,15 @@
+{
+  "name": "Subasta Benéfica Escolar",
+  "short_name": "Subasta",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#4f46e5",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "icono.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

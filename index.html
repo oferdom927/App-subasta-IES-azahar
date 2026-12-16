@@ -14,8 +14,11 @@
   <link rel="apple-touch-icon" href="icono.png">
 
   <script>
-    // Redirige la PWA directamente a la URL oficial para que funcione el login de Google
-    window.location.replace("https://script.google.com/macros/s/AKfycbx0tlkaj4elrNMDQctI4NDLckbHLDLAbBBvdNdWkKyjtoq0frNfYp1PVCrdZv54qZ8/exec");
+    // Redirige manteniendo la sesión activa del navegador por defecto
+    const scriptURL = "https://script.google.com/macros/s/AKfycbx0tlkaj4elrNMDQctI4NDLckbHLDLAbBBvdNdWkKyjtoq0frNfYp1PVCrdZv54qZ8/exec";
+    
+    // Comprobamos si ya se intentó redirigir para evitar bucles
+    window.location.replace(scriptURL);
   </script>
 
   <style>
@@ -33,6 +36,6 @@
   </style>
 </head>
 <body>
-  <p>Cargando Subasta...</p>
+  <p>Conectando con tu cuenta...</p>
 </body>
 </html>

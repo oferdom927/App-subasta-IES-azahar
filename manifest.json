@@ -3,7 +3,7 @@
   "short_name": "Subasta",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#4f46e5",
+  "background_color": "#f8fafc",
   "theme_color": "#4f46e5",
   "icons": [
     {

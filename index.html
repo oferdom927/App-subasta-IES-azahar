@@ -21,5 +21,10 @@
 </head>
 <body>
   <iframe src="https://script.google.com/macros/s/AKfycbxl87cx3NsSiMkoVFZ0vpdNj0Klyax1ePWh5BMe73G1bj-VUzcWglH4NCCLOc6YtKhW/exec"></iframe>
+  <script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('/sw.js');
+  }
+</script>
 </body>
 </html>
